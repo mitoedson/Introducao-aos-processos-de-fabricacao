@@ -1,34 +1,55 @@
-# Introdução aos Processos de Fabricação
+# Fabricação Mecânica: guia de estudo
 
-Material de estudo baseado na estrutura temática do livro *Princípios dos Processos de Fabricação Utilizando Metais e Polímeros* (Valdemir Martins Lira, Blucher, 2017), cobrindo os capítulos 1 a 6.
+Repositório de estudo da disciplina **Introdução à Fabricação Mecânica**, organizado a partir do livro de Lira (2017).
 
+> **Referência base:** LIRA, Valdemir Martins. **Princípios dos processos de fabricação utilizando metais e polímeros**. São Paulo: Blucher, 2017.
 
-**Ementa:** <br>
-Processamento de materiais; processos de fundição, processos de sinterização, processos de soldagem, processos de conformação plástica, processamento de polímeros; construção de moldes e matrizes e ferramentas; processos de usinagem; manufatura de placas de circuito impresso (usinagem química, eletroquímica, eletro-erosão), prototipagem rápida.
+As páginas indicadas em todo o repositório são as **páginas impressas do livro** (não as do PDF escaneado).
 
+## Ideia central
 
-## Sumário
+O livro classifica os processos pelo **agente de transformação**, isto é, o que age sobre o material para dar forma à peça: temperatura, resistência mecânica (força/corte) ou adição de material. Estudar por agente, e não por lista de processos, facilita comparar e escolher um processo para cada peça.
 
-1. [Introdução aos Sistemas de Fabricação](01-introducao-aos-sistemas-de-fabricacao/)
-2. [Sistema Produtivo](02-sistema-produtivo/)
-3. [Temperatura em Metais como Agente de Transformação](03-temperatura-em-metais/)
-4. [Resistência Mecânica e Temperatura como Agentes de Transformação](04-resistencia-mecanica-e-temperatura/)
-5. [Temperatura em Polímeros como Agente de Transformação](05-temperatura-em-polimeros/)
-6. [Processo de Fabricação por Adição de Material](06-adicao-de-material/)
+## Mapa do conteúdo
 
+| Bloco | Capítulos do livro | Páginas | Arquivo |
+|---|---|---|---|
+| Base | 1 Introdução aos sistemas de fabricação; 2 Sistema produtivo | 19–33 | [01-fundamentos](docs/01-fundamentos.md) |
+| Temperatura em metais | 3 | 37–65 | [02-temperatura-metais](docs/02-temperatura-metais.md) |
+| Resistência mecânica e temperatura | 4 | 67–140 | [03-conformacao-usinagem](docs/03-conformacao-usinagem.md) |
+| Temperatura em polímeros | 5 | 141–181 | [04-temperatura-polimeros](docs/04-temperatura-polimeros.md) |
+| Adição de material e soldagem | 6 | 187–210 | [05-adicao-soldagem](docs/05-adicao-soldagem.md) |
+| Exercícios | 7 e 8 | 211–232 | [06-exercicios](docs/06-exercicios.md) |
 
+## Ordem de estudo sugerida
 
-## Bibliografia Básica:
+1. **Fundamentos** (Cap. 1–2): leitura rápida; fixar tipos de produção e o papel da automação.
+2. **Temperatura em metais** (Cap. 3) e **em polímeros** (Cap. 5): processos de princípio mais direto.
+3. **Conformação e usinagem** (Cap. 4): o maior capítulo; estudar em três etapas (conformação, usinagem, acabamento).
+4. **Adição de material e soldagem** (Cap. 6).
+5. **Exercícios** (Cap. 7): revisão geral. Os exercícios de cada capítulo são feitos logo após a leitura dele.
 
-CALLISTER JR., W.D.; Materials science and engineering - an introduction, 2th Ed., J. Wiley, 1991.<br>
-HELMAN, H.; CETLIN, P. Roberto; Fundamentos da Conformação Mecânica dos Metais, 448 Artliber, São Paulo, 2005.<br>
-LIRA, Valdemir Martins. Princípios dos Processos de Fabricação Utilizando Metais e Polímeros. São Paulo: Blucher, 2017. ISBN 978-85-212-1085-6.<br>
-MANRICH, Silvio; Processamento de termoplásticos: rosca única, extrusão e matrizes, injeção e moldes. São Paulo: Artliber Editora, 2005. 431 p. ISBN 858809830-x. 
+## Método por processo
 
-### Bibliografia Complementar:
+Cada processo recebe uma ficha preenchida a partir de [`templates/ficha-processo.md`](templates/ficha-processo.md), com o mesmo roteiro: agente de transformação, materiais, grandezas e fórmulas, vantagens e limitações, aplicações e tipo de produção.
 
-NOVASKI, O.; MENDES, L.C.; Introdução à Engenharia de Fabricação Mecânica. São Paulo: Edgard Blucher, 1994.<br>
-FERRARESI, Dino; Fundamentos da usinagem dos metais. São Paulo: Edgar Blücher, 1970. 751 p. ISBN 852120257-1.<br>
-KALPAKJIAN, S.; Manufacturing engineering & tecnology, 4th Ed., Addison Wesley, 2000.<br>
-KRAJEWSKI, L.; RITZMAN, L.; MALHOTRA, M.; Administração de produção e operações. São Paulo: Prentice Hall, 2006.<br>
-SLACK, N.; CHAMBERS, S.; JOHNSTON, R.; Administração da produção. São Paulo: Atlas, 2002. ISBN: 8522432503.
+## Estrutura do repositório
+
+```text
+.
+├── README.md
+├── docs/
+│   ├── 01-fundamentos.md
+│   ├── 02-temperatura-metais.md
+│   ├── 03-conformacao-usinagem.md
+│   ├── 04-temperatura-polimeros.md
+│   ├── 05-adicao-soldagem.md
+│   └── 06-exercicios.md
+├── templates/
+│   └── ficha-processo.md
+└── fichas/            # fichas preenchidas, uma por processo
+```
+
+## Progresso
+
+Acompanhe o avanço pelas caixas de seleção (`- [ ]` / `- [x]`) em cada arquivo de `docs/`.
