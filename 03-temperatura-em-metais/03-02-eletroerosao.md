@@ -8,11 +8,11 @@
 * **Escala de produção e aplicações:** indicado para peças isoladas ou pequenas séries, moldes e matrizes para estampos e ferramentas com materiais de alta dureza, ponto de fusão bem definido, elevado calor latente e difícil usinagem convencional.
 * **Vantagens e desvantagens apontadas no livro:** o texto destaca como vantagens a obtenção de superfícies de alta qualidade praticamente sem distorções ou alterações microestruturais, e como desvantagens a baixa taxa de remoção de material, a formação de camadas refundidas e dificuldades no descarte dos fluidos dielétricos (como óleo mineral e querosene, ressaltando que o querosene é inflamável, exala odor forte e é prejudicial à saúde e ao ambiente)[cite: 13].
 
-**Figura 3.3 – Representação esquemática do equipamento utilizado na eletroerosão por penetração e a fio**
+<p align=center>**Figura 3.3 – Representação esquemática do equipamento utilizado na eletroerosão por penetração e a fio**
 
 ![Figura 3.3](image-1.png)
 
-Fonte: Lira (2017, p. 41)[cite: 11, 13].
+<p align=center>Fonte: Lira (2017, p. 41)[cite: 11, 13].
 
 * **Estratégias de operação (Figura 3.3):**
   * **Eletroerosão por penetração:** um eletrodo percorrido por cargas elétricas aproxima-se da peça submersa em fluido dielétrico, reproduzindo formas geométricas (como moldes de injeção, gravações e logotipos) com controle de movimento no eixo Z.
@@ -22,11 +22,11 @@ Fonte: Lira (2017, p. 41)[cite: 11, 13].
 
 ### 1.2 Exemplo de aplicação (Seção 3.2.1, p. 43)
 
-**Figura 3.5 – Representação esquemática do processo de manufatura de eletroerosão por penetração da parte frontal de um molde de um aparelho telefônico**
+<p align=center>**Figura 3.5 – Representação esquemática do processo de manufatura de eletroerosão por penetração da parte frontal de um molde de um aparelho telefônico**
 
 ![Figura 3.5](image-2.png)
 
-Fonte: Lira (2017, p. 43)[cite: 10, 13].
+<p align=center>Fonte: Lira (2017, p. 43)[cite: 10, 13].
 
 * **Caso apresentado (Figura 3.5):** confecção de molde via eletroerosão por penetração para a parte frontal de um telefone sem fio.
 * **Argumento do livro:** destaca que o eletrodo possui o formato geométrico complementar do produto, apontando isso como vantagem do processo por penetração em relação aos processos de usinagem por fresamento[cite: 13].

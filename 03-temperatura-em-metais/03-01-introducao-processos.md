@@ -4,11 +4,11 @@
 
 O capítulo organiza processos de fabricação considerando a temperatura e a resistência mecânica como grandezas de transformação, relacionando na Figura 3.1 técnicas como solidificação, sinterização, deformação plástica, ruptura, remoção de material e manufatura aditiva. O texto da seção 3.1 afirma que, na Figura 3.1, a *temperatura* é o principal elemento na transformação acima da temperatura ambiente, descreve grupos associados à *resistência mecânica* ($\sigma_{\text{trabalho}} < \sigma_{\text{ruptura}}$ e $\sigma_{\text{trabalho}} > \sigma_{\text{ruptura}}$) e trata dos regimes térmicos de fusão ($T_{\text{trabalho}} > T_{\text{fusão}}$) e sinterização ($T_{\text{trabalho}} < T_{\text{fusão}}$ combinada a altos valores de pressão)[cite: 12].
 
-**Figura 3.1 – Representação dos vários processos de manufatura classificados em função da aplicação de grandezas de transformação do estado da matéria-prima**
+<p align=center>**Figura 3.1 – Representação dos vários processos de manufatura classificados em função da aplicação de grandezas de transformação do estado da matéria-prima**
 
 ![Figura 3.1](image.png)
 
-Fonte: Lira (2017, p. 38)[cite: 9, 12].
+<p align=center>Fonte: Lira (2017, p. 38)[cite: 9, 12].
 
 Entre os processos citados no texto da seção 3.1 e na Figura 3.1 estão:
 
@@ -17,11 +17,11 @@ Entre os processos citados no texto da seção 3.1 e na Figura 3.1 estão:
 * **Processos associados à fusão ($T_{\text{trabalho}} > T_{\text{fusão}}$ no texto):** eletroerosão, *laser* e plasma (indicados no texto como processos com remoção de cavacos) e lingotamento e fundição (indicados no texto como sem remoção de cavacos).
 * **Consolidação por sinterização ($T_{\text{trabalho}} < T_{\text{fusão}}$ no texto, com altos valores de pressão):** sinterização (indicada no texto em referência à Figura 3.2, mas também presente na Figura 3.1 com $T_{\text{trabalho}} > T_{\text{fusão}}$)[cite: 12].
 
-**Figura 3.2 – Representação dos vários processos de manufatura classificados em função da aplicação de temperatura como grandeza principal na transformação do estado físico da matéria-prima**
+<p align=center>**Figura 3.2 – Representação dos vários processos de manufatura classificados em função da aplicação de temperatura como grandeza principal na transformação do estado físico da matéria-prima**
 
 ![Figura 3.2](image-3.png)
 
-Fonte: Lira (2017, p. 40)[cite: 11, 12].
+<p align=center>Fonte: Lira (2017, p. 40)[cite: 11, 12].
 
 * **Outras técnicas presentes na Figura 3.1:** técnicas ligadas à adição/consolidação como FDM, SLS, estereolitografia e soldagem, além de ramificações envolvendo metais e polímeros[cite: 12].
 
