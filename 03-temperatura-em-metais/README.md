@@ -10,7 +10,6 @@ O texto-base é *Princípios dos processos de fabricação utilizando metais e p
 
 1. [3.1 — Introdução aos processos](03-01-introducao-processos.md)
 2. [3.2 — Eletroerosão](03-02-eletroerosao.md)
-   - [3.2.1 — Eletroerosão: exemplo](03-02-01-eletroerosao-exemplo.md)
 3. [3.3 — Laser](03-03-laser.md)
    - [3.3.1 — Laser: exemplo](03-03-01-laser-exemplo.md)
    - [3.3.2 — Referências originais do livro](03-03-02-laser-referencias-originais.md)
