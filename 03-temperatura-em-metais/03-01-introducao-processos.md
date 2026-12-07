@@ -6,6 +6,8 @@
 
 O capítulo organiza processos de fabricação de metais considerando a temperatura como agente de transformação. A Figura 3.1 relaciona processos como solidificação, sinterização, deformação plástica e ruptura/remoção de material.
 
+![Figura 3.1](image.png)
+
 Entre os processos citados estão:
 
 - **Deformação plástica:** forjamento, extrusão, trefilação, laminação e estampagem.
