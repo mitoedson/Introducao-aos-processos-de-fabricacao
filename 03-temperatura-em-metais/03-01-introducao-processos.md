@@ -74,6 +74,8 @@ Quando o texto analisado ou os diagramas apresentam formulações que divergem d
 
 Fonte: Elaborado pelo autor com base em Lira (2017) e nas referências normativas consultadas[cite: 12].
 
+![Sugestão de correção da Figura 3.1](image-7.png)
+
 ---
 
 ## 5. Referências
