@@ -1,7 +1,5 @@
 # 3.6 — Lingotamento
 
-**Livro-base:** Lira (2017), p. 57–59.
-
 ## Conceito e modalidades
 
 O livro distingue lingotamento convencional e lingotamento contínuo. Ambos envolvem solidificação de metal líquido, mas diferem na forma de alimentação, molde, extração e produto obtido.

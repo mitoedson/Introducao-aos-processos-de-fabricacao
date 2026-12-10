@@ -1,7 +1,5 @@
 # 3.7 — Sinterização
 
-**Livro-base:** Lira (2017), p. 59–61.
-
 ## Conceito
 
 A sinterização é uma operação da metalurgia do pó na qual partículas são aquecidas sob condições controladas para desenvolver ligações metalúrgicas. Na rota convencional, o pó é preparado, compactado em uma matriz e aquecido em forno.

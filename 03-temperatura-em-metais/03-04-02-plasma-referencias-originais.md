@@ -1,7 +1,5 @@
 # 3.4.2 — Referências originais do livro
 
-**Livro-base:** Lira (2017), p. 48.
-
 A subseção apresenta as seguintes referências:
 
 CHEN, F.; CHANG, J. F. *Lecture notes on principles of plasma processing*. New York: Kluwer Academic/Plenum Publishers, 2003.

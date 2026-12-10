@@ -1,6 +1,5 @@
 # 3.5 — Fundição
 
-**Livro-base:** Lira (2017), p. 48–56.
 
 ## Conceito geral
 

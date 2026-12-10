@@ -1,7 +1,5 @@
 # 3.4 — Plasma
 
-**Livro-base:** Lira (2017), p. 46–47.
-
 ## Conceito
 
 Plasma é um gás ionizado que contém elétrons livres, íons e partículas neutras. O livro apresenta aplicações como remoção de material, deposição de filmes finos, projeção de materiais, endurecimento superficial, implantação iônica, microeletrônica, tratamentos metalúrgicos e corte de chapas por tocha plasma.
